@@ -139,7 +139,7 @@ Get the list of all buckets and process each one
 
 def process_buckets():
     
-    prefix = "aslan"
+    prefix = "umut"
 
     response = s3.list_buckets()
     bucket_list = response["Buckets"]
